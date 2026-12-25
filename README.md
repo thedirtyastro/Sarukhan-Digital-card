@@ -4,17 +4,19 @@ Next.js (App Router) · React Three Fiber · Rapier · Framer Motion · Tailwind
 
 ## Run
 ```bash
+git clone https://github.com/thedirtyastro/Sarukhan-Digital-card.git
+cd Sarukhan-Digital-card
 npm install
 npm run dev          # http://localhost:3000
 npm run typecheck && npm run lint && npm run build
 ```
 
-## Add before launch
-- `public/images/profile-photo.png` — your portrait (a clean placeholder shows until it exists)
-- `public/sounds/flip.mp3` — optional; the sound toggle only appears if this file exists
+## Images and sound
+- `public/images/profile-photo.png` — the portrait on the card. Replace it to use your own
+- `public/sounds/flip.mp3` — optional and not included; the sound toggle only appears if this file exists
 
 ## Edit your details
-Everything lives in `config/profile.ts`. `x` and `instagram` are empty: their icons stay dimmed and inert until you add URLs.
+Everything lives in `config/profile.ts`. If a social link is left empty, its icon stays dimmed and inert.
 
 ## How it works
 - Faces are painted to canvas textures on top of `public/images/royal-card-texture.png` (artwork untouched), so
